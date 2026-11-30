@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "2026-11-30-site-notices",
+      "date": "2026-11-30",
+      "category": "feature",
+      "notify": false,
+      "en": {
+        "title": "Site notices and release notes",
+        "summary": "Open Notices & updates to see announcements and track changes. Important announcements can appear at the top of the page."
+      },
+      "zh": {
+        "title": "新增站点通知和功能更新记录",
+        "summary": "打开「通知与更新」即可查看站点公告和功能变更。重要通知会显示在页面顶部。"
+      }
+    }
+  ]
+}
