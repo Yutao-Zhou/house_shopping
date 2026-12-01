@@ -14,6 +14,212 @@
         "title": "新增站点通知和功能更新记录",
         "summary": "打开「通知与更新」即可查看站点公告和功能变更。重要通知会显示在页面顶部。"
       }
+    },
+    {
+      "id": "2026-11-26-calculator-inputs",
+      "date": "2026-11-26",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "改进计算器的数字输入",
+        "summary": "多个计算器统一了数字步进和输入交互，键盘和页面上的加减按钮使用相同步长。"
+      },
+      "en": {
+        "title": "Improved numeric inputs",
+        "summary": "Calculators gained consistent number stepping and input controls for keyboard and on-screen buttons."
+      },
+      "sourceCommits": [
+        "836881b7cfbc80425c542fca199992d9da3d9967"
+      ]
+    },
+    {
+      "id": "2026-11-26-school-district-comparison",
+      "date": "2026-11-26",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "私校与学区换房比较",
+        "summary": "可比较继续住在现有住房并支付私校学费，或搬到目标学区就读公校的长期支出与净资产。"
+      },
+      "en": {
+        "title": "Private school versus moving districts",
+        "summary": "Compare staying and paying private-school tuition with moving to a public-school district, including long-term costs and net worth."
+      },
+      "sourceCommits": [
+        "2116c2954b55071708c15e7b993e2a5d3868c83a"
+      ]
+    },
+    {
+      "id": "2026-11-26-price-linked-housing-costs",
+      "date": "2026-11-26",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "房产税和保险随房价调整",
+        "summary": "税费与保险可以用固定年度金额，也可以按房价比例估算，适用于月供、买租和换房测算。"
+      },
+      "en": {
+        "title": "Price-linked tax and insurance",
+        "summary": "Choose fixed annual amounts or estimates linked to home value in supported mortgage, buy-versus-rent and home-move calculations."
+      },
+      "sourceCommits": [
+        "40cba280702bf4b11ed3c7b729d49e33ca326f57"
+      ]
+    },
+    {
+      "id": "2026-11-26-home-move-calculator",
+      "date": "2026-11-26",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "换房与资金规划",
+        "summary": "估算卖掉旧房后的可用净额、新房首付和贷款，并查看换房需要准备的现金。"
+      },
+      "en": {
+        "title": "Home move and cash planner",
+        "summary": "Estimate net sale proceeds, the down payment and loan for the next home, and the cash needed for the move."
+      },
+      "sourceCommits": [
+        "f6d325311f6cb872669142e07b6ecc29e6d27d73"
+      ]
+    },
+    {
+      "id": "2026-11-23-manage-existing-mortgage",
+      "date": "2026-11-23",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "现有房贷管理与还清规划",
+        "summary": "输入当前贷款余额和还款信息，比较现有计划、每月多还和一次性偿还等方案的还清时间与利息。"
+      },
+      "en": {
+        "title": "Manage and pay down an existing mortgage",
+        "summary": "Compare the current payoff schedule with extra monthly or lump-sum principal payments using your remaining balance."
+      },
+      "sourceCommits": [
+        "bc1aa4bfb7f3800686d4237feadd56cf35f3345b"
+      ]
+    },
+    {
+      "id": "2026-11-10-buy-versus-rent",
+      "date": "2026-11-10",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "买房与租房比较",
+        "summary": "比较买房和租房的长期现金支出、投资收益及净资产，并查看逐年差异。"
+      },
+      "en": {
+        "title": "Buy-versus-rent comparison",
+        "summary": "Compare long-term housing costs, investment returns and net worth for buying versus renting, with annual results."
+      },
+      "sourceCommits": [
+        "a1fdc801efce2b0af831fdd2a4a767cd4a729f37"
+      ]
+    },
+    {
+      "id": "2026-11-09-appearance",
+      "date": "2026-11-09",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "深浅色主题",
+        "summary": "新增深浅色切换，图表与表单同步适配，浏览器会记住选择。"
+      },
+      "en": {
+        "title": "Light and dark appearance",
+        "summary": "Added a persistent theme switch, including themed charts and form controls."
+      },
+      "sourceCommits": [
+        "1618dfc62aaac65aa20cf76535bbd07995bb434d"
+      ]
+    },
+    {
+      "id": "2026-11-09-mortgage-refinance",
+      "date": "2026-11-09",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "再融资测算",
+        "summary": "比较保留原贷款与再融资后的月供、费用及剩余债务，并查看调整剩余本金后的回本表现。"
+      },
+      "en": {
+        "title": "Mortgage refinance simulator",
+        "summary": "Compare payments, fees and remaining debt with the original loan and see debt-adjusted refinance break-even."
+      },
+      "sourceCommits": [
+        "42c861bb05892e8fbbb4dc7c845c05819b08bb1f"
+      ]
+    },
+    {
+      "id": "2026-11-09-mortgage-recast",
+      "date": "2026-11-09",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "房贷重算月供",
+        "summary": "对比原方案、一次性提前还本和还本后重算月供三种方案，查看月供、利息和贷款期限。"
+      },
+      "en": {
+        "title": "Mortgage recast scenarios",
+        "summary": "Compare the original schedule, a lump-sum prepayment, and a recast after that payment, including monthly payments, interest and term."
+      },
+      "sourceCommits": [
+        "54e595789839647f7dfc8a54aad57745741efd67"
+      ]
+    },
+    {
+      "id": "2026-11-08-concept-help",
+      "date": "2026-11-08",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "计算概念说明",
+        "summary": "点击计算器中的信息图标，查看相关房贷概念的中英文说明。"
+      },
+      "en": {
+        "title": "Bilingual calculator help",
+        "summary": "Information buttons gained accessible explanations of mortgage concepts in English and Chinese."
+      },
+      "sourceCommits": [
+        "2f3d6d35a4740c42b49ba28ff4050e913744bfdc"
+      ]
+    },
+    {
+      "id": "2026-11-08-nestwise-planner",
+      "date": "2026-11-08",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "双语房贷规划工具上线",
+        "summary": "新版支持按房价或贷款额估算住房开支、试算提前还款、保存和比较方案、分享链接及导出还款明细。"
+      },
+      "en": {
+        "title": "Bilingual Nestwise planner launched",
+        "summary": "The redesigned planner added housing cost estimates, extra-payment scenarios, saved comparisons, share links and amortization CSV export."
+      },
+      "sourceCommits": [
+        "2fb476072e5e330cf38c9f4044317b98bc05447d"
+      ]
+    },
+    {
+      "id": "2024-09-10-first-mortgage-calculator",
+      "date": "2024-09-10",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "初版房贷计算器",
+        "summary": "提供每月本金与利息明细，并标出本金部分首次超过利息的月份。"
+      },
+      "en": {
+        "title": "First mortgage calculator",
+        "summary": "The first release showed monthly principal and interest and highlighted when the principal payment first exceeded interest."
+      },
+      "sourceCommits": [
+        "d18c7734f6942eeae34b7b4ce7af7c1dd92e3d2e",
+        "181df4b9a85e3214753fd9835a5428e1f9ead24b",
+        "7c6db7a77f04febbe5aeae948cb522e0ccfb0872"
+      ]
     }
   ]
 }
